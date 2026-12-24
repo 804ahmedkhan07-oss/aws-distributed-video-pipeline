@@ -19,7 +19,7 @@ Video transcoding is slow and CPU-heavy, so it should not run inside a web reque
 
 ## Architecture
 
-![Architecture diagram](architecture/architecture.png)
+![Architecture diagram](https://github.com/804ahmedkhan07-oss/aws-distributed-video-pipeline/blob/main/docs/architecture.png)
 
 ## How it works
 
