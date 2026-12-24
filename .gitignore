@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Secrets and local config
+.env
+*.pem
+*.ppk
+.aws/
+build/
+
+# Media and temporary output
+*.mp4
+*.m3u8
+segment_*.ts
+uploads/
+hls_output/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
