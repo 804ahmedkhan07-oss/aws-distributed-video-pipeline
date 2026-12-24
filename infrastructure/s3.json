@@ -1,0 +1,15 @@
+#cors
+
+{
+  "CORSRules": [
+    { "AllowedOrigins": ["<WEB_ORIGIN>"], "AllowedMethods": ["GET", "HEAD"], "AllowedHeaders": ["*"] }
+  ]
+}
+
+#notification
+
+{
+  "QueueConfigurations": [
+    { "QueueArn": "arn:aws:sqs:<REGION>:<ACCOUNT_ID>:VideoQueue", "Events": ["s3:ObjectCreated:*"] }
+  ]
+}
