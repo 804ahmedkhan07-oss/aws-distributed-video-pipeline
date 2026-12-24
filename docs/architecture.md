@@ -1,6 +1,6 @@
 # Architecture
 
-![Architecture diagram](..https://github.com/804ahmedkhan07-oss/aws-distributed-video-pipeline/blob/main/docs/architecture.png)
+![Architecture diagram](../https://github.com/804ahmedkhan07-oss/aws-distributed-video-pipeline/blob/main/docs/architecture.png)
 
 ## Components
 
