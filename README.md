@@ -68,7 +68,7 @@ Follow the [deployment guide](docs/deployment.md) to create the AWS resources.
 
 ## Lab vs. production
 
-This is a **learning lab**, not a production deployment. It uses a public subnet and simplified access rules. The [security notes](docs/security.md) explain what should change for production.
+This is a **learning project**, not a production deployment. It uses a public subnet and simplified access rules. The [security notes](docs/security.md) explain what should change for production.
 
 ## Roadmap
 
